@@ -1,7 +1,6 @@
 <html> 
  <head>
-  <title> Hola github
-  </title>
+  <title> Hola github </title>
  </head>
  <body>
   <h1> Hii Mundo github</h1>
