@@ -1,8 +1,8 @@
 <html> 
- <heat>
+ <head>
   <title> Hola github
   </title>
- </heat>
+ </head>
  <body>
   <h1> Hii Mundo github</h1>
  </body>
